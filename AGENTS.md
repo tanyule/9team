@@ -13,7 +13,7 @@
 
 | 层 | 约定 |
 | --- | --- |
-| 形态 | 单仓库、前后端分离；前后端独立开发、构建、部署；共享同一 Gitee 仓库 |
+| 形态 | 单仓库、前后端分离；前后端独立开发、构建、部署；同一提交历史同时推送到 Gitee（课程提交入口）与 GitHub（代码镜像） |
 | 后端 | Spring Boot 3.x、Java 17 LTS、Maven Wrapper；Spring Web、Bean Validation、Spring Security、MyBatis、MySQL Connector/J |
 | 前端 | Vue 3、Vite、TypeScript、Vue Router、Pinia、Axios；移动端优先，可用 Vant 4；包管理器用 pnpm 并提交锁文件 |
 | 数据库 | MySQL 8.x，InnoDB，`utf8mb4`；金额、库存扣减与状态流转以数据库事务为准 |

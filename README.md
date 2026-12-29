@@ -97,6 +97,15 @@ D2 的 AI 辅助验证已在隔离的 MySQL 8.0.45 实例中完成（两次初�
 - [03-人工审查记录](docs/03-人工审查记录.md)
 - [04-本地建表验证记录](docs/04-本地建表验证记录.md)
 
+## 远程仓库
+
+同一份本地 `main` 提交历史同时推送到两个公开仓库，二者内容保持一致：
+
+- **GitHub（日常代码托管 / 镜像）**：<https://github.com/tanyule/9team>
+- **Gitee（本课程 D2 提交入口）**：<https://gitee.com/tanyule/9team>
+
+本地 `origin` 指向 GitHub，`gitee` 指向 Gitee。课程提交以 Gitee 链接为准；如需在两个平台间同步，先拉取再按顺序推送到两个远程。
+
 ## 后续编码与部署（不属于 D2）
 
 D2 不运行 `npm install`、Maven 构建或部署命令；`frontend/`、`backend/`、`deploy/` 目前只有说明文件。后续进入编码前需学生确认需求/设计并安装 JDK 17。生产部署方案为 Nginx 提供前端静态资源并反向代理 `/api` 到 Spring Boot，MySQL 仅内网访问；配置通过环境变量注入，仓库不放真实密钥。当前未配置 CI/CD。
