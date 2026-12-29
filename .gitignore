@@ -1,0 +1,40 @@
+# 依赖目录（由包管理器根据锁文件恢复）
+node_modules/
+.pnpm-store/
+
+# 前端构建产物与测试输出
+dist/
+dist-ssr/
+.vite/
+coverage/
+playwright-report/
+test-results/
+
+# 后端构建产物（Maven / Gradle / IDEA）
+target/
+build/
+out/
+*.iml
+
+# 编辑器与操作系统生成的文件
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# 本地环境变量与密钥：只保留可公开的示例文件
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 日志与本地临时数据库
+*.log
+logs/
+*.sqlite
+*.db
+
+# 部署工具缓存
+.netlify/
